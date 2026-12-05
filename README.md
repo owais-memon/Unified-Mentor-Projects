@@ -109,25 +109,25 @@ Technologies Used: Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 Machine Learning Approach
 The project follows a complete machine learning pipeline:
 
-1️⃣ Data Loading
+1️) Data Loading
 Dataset loaded using Pandas
-2️⃣ Data Cleaning
+2️) Data Cleaning
 Selection of numeric columns
 Removal of missing values
-3️⃣ Feature Selection
+3️) Feature Selection
 Last column selected as target variable
 Remaining columns used as input features
-4️⃣ Train-Test Split
+4️) Train-Test Split
 80% training data
 20% testing data
-5️⃣ Model Training
+5️) Model Training
 Linear Regression model used
-6️⃣ Model Evaluation
+6️) Model Evaluation
 Performance measured using:
 Mean Absolute Error (MAE)
 Mean Squared Error (MSE)
 R² Score
-7️⃣ Visualization
+7️) Visualization
 Actual vs Predicted value scatter plot
 
  Evaluation Metrics
@@ -220,21 +220,21 @@ Income Composition
 Population
 
 Technical Implementation
-1️⃣ Data Preprocessing
+1️) Data Preprocessing
 Missing value analysis
 Iterative Imputation (MICE)
 Removal of highly incomplete countries
 Log transformations (GDP, Population)
 Feature scaling where required
 
-2️⃣ Advanced Feature Engineering
+2️) Advanced Feature Engineering
 Immunization Composite Index
 GDP Growth Rate
 Lag Features (GDP_lag1, HealthExp_lag1, Schooling_lag1)
 Interaction Terms
 Segmentation variables (Developed vs Developing)
 
-3️⃣ Statistical Modeling
+3️) Statistical Modeling
 Multiple Linear Regression (OLS)
 Coefficient interpretation
 p-values and statistical inference
@@ -243,25 +243,25 @@ Variance Inflation Factor (VIF)
 Breusch-Pagan test for heteroskedasticity
 Residual analysis
 
-4️⃣ Machine Learning Models
+4️) Machine Learning Models
 Random Forest Regressor (with hyperparameter tuning)
 XGBoost Regressor
 TimeSeriesSplit cross-validation (to respect panel time structure)
 
 Model Evaluation Metrics: R² Score, RMSE, Cross-validated performance
 
-5️⃣ Segmentation Analysis
+5️) Segmentation Analysis
 Separate models for:
 Developed countries
 Developing countries
 Findings show structural differences in determinants.
 
-6️⃣ Model Interpretability
+6️) Model Interpretability
 Feature Importance (Tree-based models)
 Policy driver ranking
 Comparative impact analysis
 
-7️⃣ Deployment
+7️) Deployment
 An interactive Streamlit dashboard allows:
 Country selection
 Trend visualization
@@ -317,19 +317,19 @@ product_link
 Since transactional inventory data was not available, rating_count is used as a demand proxy and enhanced through simulation.
 
 Key Features
-1️⃣ Advanced Data Cleaning
+1️) Advanced Data Cleaning
 Removes currency symbols and formatting
 Converts string-based numeric columns
 Handles missing values safely
 
-2️⃣ Feature Engineering
+2️) Feature Engineering
 Margin calculation
 Demand proxy modeling
 Lead time simulation
 Demand variance modeling
 Annual demand estimation
 
-3️⃣ Machine Learning Demand Forecasting
+3️) Machine Learning Demand Forecasting
 Model:
 Random Forest Regressor
 
@@ -337,7 +337,7 @@ Model evaluation metrics: RMSE, MAE, MAPE
 
 Uses TimeSeriesSplit cross-validation to ensure realistic forecasting performance.
 
-4️⃣ Inventory Policy Optimization
+4️) Inventory Policy Optimization
 Implements:
 Economic Order Quantity (EOQ)
 Safety Stock (Service-level based)
@@ -346,44 +346,44 @@ Includes:
 Monte Carlo-based demand variance handling
 Optimization using scipy.optimize
 
-5️⃣ ABC Classification
+5️) ABC Classification
 Products categorized into:
 A (High value, tight control)
 B (Moderate control)
 C (Bulk/low value items)
 
-6️⃣ Clustering (SKU Segmentation)
+6️) Clustering (SKU Segmentation)
 Uses KMeans clustering based on:
 Annual demand
 Unit cost
 Lead time
 Creates intelligent inventory segmentation.
 
-7️⃣ Risk Scoring Engine
+7️) Risk Scoring Engine
 Composite risk score based on:
 Demand variability
 Lead time
 Annual value
 Ranks high-risk products for management focus.
 
-8️⃣ Financial Impact Simulation
+8️) Financial Impact Simulation
 Calculates:
 Current inventory cost, Optimized cost, Total projected savings
 
 Provides measurable business impact.
 
-9️⃣ Automated Replenishment Engine
+9️) Automated Replenishment Engine
 Triggers purchase orders when:
 Current Inventory ≤ Reorder Point
 
 Exports: purchase_orders.csv
 
-🔟 SQL Integration
+10) SQL Integration
 Stores processed data into: inventory_system.db
 
 Demonstrates production-level database handling.
 
-1️⃣1️⃣ Interactive Dashboard
+11) Interactive Dashboard
 Exports:
 dashboard.html
 
@@ -435,46 +435,46 @@ Seaborn
 WordCloud
 
 🔬 Project Workflow
-1️⃣ Data Cleaning
+1️) Data Cleaning
 Lowercasing
 Removing URLs, mentions, hashtags
 Stopword removal
 Lemmatization
 
-2️⃣ Sentiment Analysis
+2️) Sentiment Analysis
 VADER sentiment scoring
 Classification into:
 Positive - Neutral - Negative
 
-3️⃣ Machine Learning Model
+3️) Machine Learning Model
 TF-IDF vectorization
 Logistic Regression classifier
 Train-test split
 Model evaluation (Accuracy, Precision, Recall, F1-score)
 
-4️⃣ Topic Modeling
+4️) Topic Modeling
 CountVectorizer
 Latent Dirichlet Allocation (LDA)
 Extraction of top keywords per topic
 
-5️⃣ Engagement Analysis
+5️) Engagement Analysis
 Sentiment vs Likes
 Sentiment vs Comment volume
 
-6️⃣ Time Series Analysis
+6️) Time Series Analysis
 Monthly sentiment trend visualization
 
-📊 Model Performance
+ Model Performance
 The Logistic Regression model is trained on TF-IDF features and evaluated using:
 Accuracy Score, Confusion Matrix, Classification Report
 
-📈 Key Insights
+ Key Insights
 Public sentiment towards NASA is predominantly positive.
 High-engagement comments often correlate with emotionally strong sentiment.
 Topic modeling reveals recurring themes around missions, space exploration, and scientific achievements.
 Sentiment trends vary across months depending on major events.
 
-📷 Visualizations Included
+ Visualizations Included
 
 Sentiment Distribution Plot
 WordCloud of frequent terms:

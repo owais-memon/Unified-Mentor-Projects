@@ -17,17 +17,17 @@ Project 1 :Climate-Change-Modeling/
 
 Project 2 : advanced-healthcare-recommendation/
 │
-├── 📁 data/
+├── data/
 │   ├── raw/
 │   │   └── blood_data.csv
 │   ├── processed/
 │   │   └── cleaned_data.csv
 │   └── external/
 │
-├── 📁 notebooks/
+├── notebooks/
 │   └── healthcare_ai_notebook.ipynb
 │
-├── 📁 src/
+├── src/
 │   ├── data_preprocessing.py
 │   ├── model_training.py
 │   ├── rule_engine.py
@@ -35,18 +35,18 @@ Project 2 : advanced-healthcare-recommendation/
 │   ├── logging_utils.py
 │   └── prediction_pipeline.py
 │
-├── 📁 artifacts/
+├── artifacts/
 │   ├── trained_model.pkl
 │   ├── preprocessor.pkl
 │   ├── meta.json
 │   └── prediction_logs.json
 │
-├── 📁 reports/
+├── reports/
 │   ├── model_evaluation_metrics.png
 │   ├── shap_explanations.png
 │   └── final_report.pdf
 │
-├── 📁 api/
+├── api/
 │   └── fastapi_app.py
 │
 ├── requirements.txt
